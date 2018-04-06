@@ -47,3 +47,8 @@ Step 11 - join the #welcome channel:
 Step 12 - send instructor a message:
 
 ![](https://i.imgur.com/b8oxfcR.png)
+
+## What is Slack?
+Slack is a messaging app that will allow you to chat with other students in the course, as well as Hack Reactor staff. If you are quite curious, [this video](https://www.youtube.com/watch?v=9RJZMSsH7-g) paints a decent high level view.
+
+Many of the features mentioned will not directly apply to your usage of Slack, as ours is a free version. The video appears to be a highly polished sales pitch from Slack themselves, but may help those completely unfamiliar with the service. Once you have signed into our team, you can continue using Slack in your browser simply by (re)visiting [hackreactor-freeprep.slack.com](hackreactor-freeprep.slack.com). Otherwise you can download the app to your local machine. Both are effective.
