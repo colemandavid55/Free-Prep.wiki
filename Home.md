@@ -11,8 +11,8 @@ Please see the instructions listed in each of the following:
 * [Accessing the Course](https://github.com/colemandavid55/Free-Prep/wiki/Accessing-the-Course)
 
 ## What is Github?
-According to their website: Github brings together the world's largest community of developers to discover, share, and build better software. From open source projects to private team repositories, we're your all-in-one platform for collaborative development.
-For more information about Github and how it relates to the world of software engineering, please consult this [article](https://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/)
+According to their website: Github brings together the world's largest community of developers to discover, share, and build better software. From open source projects to private team repositories, they purport to be an engineer's all-in-one platform for collaborative development. 
+For an excellently beginner article of information about Github and how it relates to the world of software engineering, please consult this [link.](https://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/)
  
 ## What is Slack?
 Slack is a messaging app that will allow you to chat with other students in the course, as well as Hack Reactor staff. Here is a video that gives 
