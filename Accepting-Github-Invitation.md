@@ -1,4 +1,6 @@
-This is how to accept a Github Invitation. You should have already created accounts for both Google and Github, and hopefully verified your email for Github. Not to worry if you have not verified, simply follow the screenshots below. 
+## Accepting the Github Invitation
+
+You should have already created accounts for both Google and Github, and hopefully verified your email for Github. Not to worry if you have not verified, simply follow the screenshots below. 
 
 Verify your email for Github:
 
