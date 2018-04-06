@@ -6,6 +6,6 @@ Below is a screenshot of the email you should have received after successfully c
 
 Please follow the instructions listed in each of the following:
 
-* Accepting a Github Invitation
-* Joining the Slack Team
-* Accessing the Course
+* [Accepting a Github Invitation](https://github.com/colemandavid55/Free-Prep/wiki/Accepting-Github-Invitation)
+* [Joining the Slack Team](https://github.com/colemandavid55/Free-Prep/wiki/Joining-the-Slack-Team)
+* [Accessing the Course](https://github.com/colemandavid55/Free-Prep/wiki/Accessing-the-Course)
