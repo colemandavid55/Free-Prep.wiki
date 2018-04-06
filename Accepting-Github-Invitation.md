@@ -6,9 +6,13 @@ Step 1: open invitation email from Github:
 
 ![](https://i.imgur.com/qxxoOyY.png)
 
-Step 2: click on Join Hack Reactor link
+Step 2: click on Join Hack Reactor link:
 
 ![](https://i.imgur.com/lfei0nI.png)
+
+Step 3: click on Join Hack Reactor button:
+
+![](https://i.imgur.com/OxoQlIq.png)
 
 ## What is Github?
 According to their website: Github brings together the world's largest community of developers to discover, share, and build better software. From open source projects to private team repositories, they purport to be an engineer's all-in-one platform for collaborative development. 
