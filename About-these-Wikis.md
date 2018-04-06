@@ -1,10 +1,6 @@
 ## Welcome to the Free-Prep wikis!
 
-Below is a screenshot of the email you should have received after successfully completing Step 2:
-
-![](https://i.imgur.com/wf0YfBr.png)
-
-Please see the instructions listed in each of the following:
+Please feel free to consult the instructions listed in each of the following wikis:
 
 * [Accepting a Github Invitation](https://github.com/colemandavid55/Free-Prep/wiki/Accepting-Github-Invitation)
 * [Joining the Slack Team](https://github.com/colemandavid55/Free-Prep/wiki/Joining-the-Slack-Team)
