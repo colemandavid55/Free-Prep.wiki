@@ -8,3 +8,6 @@ Step 2 - enter email address:
 
 Step 3 - follow instructions on this page:
 ![](https://i.imgur.com/AEr48dd.png) 
+
+Step 4 - confirm your email address:
+![](https://i.imgur.com/hQXA6Lh.png)
