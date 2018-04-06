@@ -1,4 +1,4 @@
-Welcome to the Free-Prep wiki!
+Welcome to the Free-Prep wikis!
 
 Please follow the instructions listed in each of the following:
 
