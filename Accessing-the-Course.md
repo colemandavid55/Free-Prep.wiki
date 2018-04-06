@@ -1,4 +1,4 @@
-This is how to access the Course.
+## Accessing the Course
 
 ## What are MakerPass and Learn?
 Makerpass is your global, single-login authentication portal for signing into and using various Free Prep applications and services. Simply log in through your GitHub account and you are all set to access the course. 
