@@ -10,6 +10,9 @@ Step 3: Sign in with Github:
 
 ![](https://i.imgur.com/isUO32g.png)
 
+Step 4: Authorize Makerpass - this allows you to sign in to the course using your Github account:
+
+![](https://i.imgur.com/dcKJm3E.png)
 
 ## What are MakerPass and Learn?
 Makerpass is your global, single-login authentication portal for signing into and using various Free Prep applications and services. Simply log in through your GitHub account and you are all set to access the course. 
