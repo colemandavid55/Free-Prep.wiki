@@ -1,4 +1,4 @@
-## Accepting the Github invitation.
+## Accepting the Github invitation
 
 ![]()
 
