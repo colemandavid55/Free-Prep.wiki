@@ -6,5 +6,5 @@ Step 1 - click link from email:
 Step 2 - enter email address:
 ![](https://i.imgur.com/uo3x5zM.png)
 
-Step 3 - see this page:
+Step 3 - follow instructions on this page:
 ![](https://i.imgur.com/AEr48dd.png) 
