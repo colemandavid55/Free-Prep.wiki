@@ -29,3 +29,6 @@ Step 9 - click on channels:
 
 Step 10 - select the #welcome channel:
 ![](https://i.imgur.com/Puv0xd7.png)
+
+Step 11 - join the #welcome channel:
+![](https://i.imgur.com/QqL3t99.png)
