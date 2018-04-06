@@ -1,6 +1,8 @@
 Welcome to the Free-Prep wikis!
 
-![](https://i.imgur.com/mUC9fSb.png)
+Below is a screenshot of the email you should have received after successfully completing Step 2:
+
+![](https://i.imgur.com/wf0YfBr.png)
 
 Please follow the instructions listed in each of the following:
 
