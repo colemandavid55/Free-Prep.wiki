@@ -1,6 +1,8 @@
 ## Accepting the Github invitation
 
-![]()
+Step 1: open email from Github:
+
+![](https://i.imgur.com/qxxoOyY.png)
 
 ## What is Github?
 According to their website: Github brings together the world's largest community of developers to discover, share, and build better software. From open source projects to private team repositories, they purport to be an engineer's all-in-one platform for collaborative development. 
