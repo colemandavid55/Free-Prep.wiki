@@ -20,3 +20,9 @@ Step 6 - review and accept terms of service:
 
 Step 7 - skip the "invite your teammates" step:
 ![](https://i.imgur.com/DT9Tr8u.png)
+
+Step 8 - you are now on Slack, take or skip the tutorial:
+![](https://i.imgur.com/Cg4yBzb.png)
+
+Step 9 - slick on channels:
+![](https://i.imgur.com/FQfEdLZ.png)
