@@ -24,5 +24,8 @@ Step 7 - skip the "invite your teammates" step:
 Step 8 - you are now on Slack, take or skip the tutorial:
 ![](https://i.imgur.com/Cg4yBzb.png)
 
-Step 9 - slick on channels:
+Step 9 - click on channels:
 ![](https://i.imgur.com/FQfEdLZ.png)
+
+Step 10 - select the #welcome channel:
+![](https://i.imgur.com/Puv0xd7.png)
