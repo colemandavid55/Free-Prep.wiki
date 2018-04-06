@@ -14,6 +14,8 @@ Step 3: click on Join Hack Reactor button:
 
 ![](https://i.imgur.com/OxoQlIq.png)
 
+And that's it! Github is an indispensable tool for engineers, and you are now part of the Hack Reactor github organization. We would like to take this opportunity to ask that you please refrain from misconduct within our systems, and confine yourself to the Learn and Challenge Apps that will soon be introduced.
+
 ## What is Github?
 According to their website: Github brings together the world's largest community of developers to discover, share, and build better software. From open source projects to private team repositories, they purport to be an engineer's all-in-one platform for collaborative development. 
 
