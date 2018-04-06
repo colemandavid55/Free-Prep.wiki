@@ -11,3 +11,6 @@ Step 3 - follow instructions on this page:
 
 Step 4 - confirm your email address:
 ![](https://i.imgur.com/hQXA6Lh.png)
+
+Step 5 - enter your name and choose a password:
+![](https://i.imgur.com/WD3qLdY.png)
