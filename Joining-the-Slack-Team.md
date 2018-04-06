@@ -14,3 +14,6 @@ Step 4 - confirm your email address:
 
 Step 5 - enter your name and choose a password:
 ![](https://i.imgur.com/WD3qLdY.png)
+
+Step 6 - review and accept terms of service:
+![](https://i.imgur.com/959m4Ok.png)
