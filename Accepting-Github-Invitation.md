@@ -1,6 +1,8 @@
 ## Accepting the Github invitation
 
-Step 1: open email from Github:
+Step 0: make sure you are logged into your Github account in another tab of your browser.
+
+Step 1: open invitation email from Github:
 
 ![](https://i.imgur.com/qxxoOyY.png)
 
