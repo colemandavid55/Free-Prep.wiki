@@ -1,1 +1,6 @@
 This is how to access the Course.
+
+## What are MakerPass and Learn?
+Makerpass is your global, single-login authentication portal for signing into and using various Free Prep applications and services. Simply log in through your GitHub account and you are all set to access the course. 
+
+The Learn app is a content-delivery system that sources the content of our Free Prep course. In more straightforward terms, this is where the course lives. By signing in to MakerPass, you can access the content of the course with Learn. There are articles related to the technical interview, as well as links to the challenges, or toy problems that make up the heart of the Free Prep course. It will be updated regularly so one thing to keep in mind is that you will want to sign in and out if something appears out of sorts. Generally, this will fix minor issues. If an issue persists, please reach out to Hack Reactor Staff on Slack, our else send an email to reactor.prep@hackreactor.com.
