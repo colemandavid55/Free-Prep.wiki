@@ -1,8 +1,6 @@
 ## Joining the Slack Team
 
-Step 1 - click link from email:
-
-![](https://i.imgur.com/pd17n9L.png)
+Step 1 - click join link from email:
 
 Step 2 - enter email address:
 
