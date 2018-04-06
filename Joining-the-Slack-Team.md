@@ -17,3 +17,6 @@ Step 5 - enter your name and choose a password:
 
 Step 6 - review and accept terms of service:
 ![](https://i.imgur.com/959m4Ok.png)
+
+Step 7 - skip the "invite your teammates" step:
+![](https://i.imgur.com/DT9Tr8u.png)
