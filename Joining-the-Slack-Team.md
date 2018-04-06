@@ -1,4 +1,4 @@
-This is how to Join our Slack Team:
+## Joining our Slack Team
 
 Step 1 - click link from email:
 
