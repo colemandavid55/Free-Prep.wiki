@@ -1,6 +1,6 @@
 Welcome to the Free-Prep wikis!
 
-![](https://imgur.com/a/VtKMN)
+![](https://imgur.com/mUC9fSb)
 
 Please follow the instructions listed in each of the following:
 
