@@ -18,6 +18,11 @@ First:
 
 Second:
 ![](https://i.imgur.com/Z9QWaJE.png)
+
+Step 5: Start on the material:
+
+![](https://i.imgur.com/Z9QWaJE.png)
+
 ## What are MakerPass and Learn?
 Makerpass is your global, single-login authentication portal for signing into and using various Free Prep applications and services. Simply log in through your GitHub account and you are all set to access the course. 
 
