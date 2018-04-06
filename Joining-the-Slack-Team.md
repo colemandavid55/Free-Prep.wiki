@@ -43,3 +43,7 @@ Step 10 - select the #welcome channel:
 Step 11 - join the #welcome channel:
 
 ![](https://i.imgur.com/QqL3t99.png)
+
+Step 12 - send instructor a message:
+
+![](https://i.imgur.com/b8oxfcR.png)
