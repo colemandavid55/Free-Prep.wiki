@@ -1,0 +1,1 @@
+Finding typos will earn the discoverer a 10% bonus bump (per typo found, negotiations on what constitutes a typo are welcome) on their way towards unlocking the mock interviews at 80% completion. For example, if you have completed 70% of the challenges, and you have found a typo, we will consider that you have unlocked your mock interviews. 
