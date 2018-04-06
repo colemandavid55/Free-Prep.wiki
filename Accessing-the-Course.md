@@ -2,9 +2,13 @@
 
 Step 1: Click on the link within the email that refers to "Accessing the course".
 
-Step 2: Click sign in:
+Step 2: Click sign in button:
 
 ![](https://i.imgur.com/X82krXu.png)
+
+Step 3: Sign in with Github:
+
+![](https://i.imgur.com/isUO32g.png)
 
 
 ## What are MakerPass and Learn?
