@@ -2,8 +2,6 @@
 
 These wikis are here to give you some screenshot guided assistance as you join our platforms for Free Prep. Please do not alter to these wiki pages without direct approval, as many students will be accessing this content. That said, if you accidentally slip and somehow change/delete/edit or whatever, or have any questions or concerns, please send an email to david.coleman@hackreactor.com. BE SURE TO INCLUDE one of the following nonnegotiable subjects; "Ruh Roh", "Uh Oh SpaghettiOs", or "Only a Sith deals in absolutes". Using one of these subjects will ensure a prompt and helpful response.
 
-You can access 
-
 ## What is Github?
 According to their website: Github brings together the world's largest community of developers to discover, share, and build better software. From open source projects to private team repositories, they purport to be an engineer's all-in-one platform for collaborative development. 
 
